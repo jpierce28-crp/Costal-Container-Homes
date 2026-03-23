@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Coastal Container Homes | Florida Rental Living</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🌴 Coastal Container Homes</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#locations">Locations</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Modern Container Rentals in Beautiful Florida</h1>
+    <p>Eco-Friendly. Affordable. Beachfront & Open Land Living.</p>
+    <a href="#contact" class="btn">Book Your Stay</a>
+  </div>
+</section>
+
+<section id="about" class="about-section">
+  <div class="about-container">
+    <h2>About Our Homes</h2>
+    <p class="about-description">
+      We transform high-quality shipping containers into stunning, modern rental homes 
+      designed for Florida’s beaches and open landscapes. Each unit is insulated, 
+      climate-controlled, and fully furnished for comfort and style.
+    </p>
+
+    <div class="features-grid">
+      <div class="feature">✔ Energy Efficient Design</div>
+      <div class="feature">✔ Hurricane-Ready Construction</div>
+      <div class="feature">✔ Solar Options Available</div>
+      <div class="feature">✔ Smart Home Technology</div>
+    </div>
+  </div>
+</section>
+
+<section id="locations" class="locations">
+  <h2>Our Florida Locations</h2>
+  <div class="location-grid">
+
+    <div class="card">
+      <img src="images/destincoasthouse.jpg" alt="">
+      <h3>Destin Coast</h3>
+      <p>Steps from white sand beaches and emerald waters.</p>
+    </div>
+
+    <div class="card">
+      <img src="images/clrwrhouse.jpg" alt="">
+      <h3>Pass-a-Grille, St. Pete & Clearwater</h3>
+      <p>Peaceful coastal escapes with modern design.</p>
+    </div>
+
+    <div class="card">
+      <img src="images/floridaopenlandhouse.jpg" alt="">
+      <h3>Central Florida Open Land</h3>
+      <p>Private countryside living surrounded by nature.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="pricing" class="pricing">
+  <h2>Rental Pricing</h2>
+  <div class="price-grid">
+
+    <div class="price-card">
+      <h3>Weekend Stay</h3>
+      <p class="price">$350 - $600</p>
+    </div>
+
+    <div class="price-card">
+      <h3>Weekly Rental</h3>
+      <p class="price">$1,200 - $2,000</p>
+    </div>
+
+    <div class="price-card">
+      <h3>Monthly Rental</h3>
+      <p class="price">$2,500 - $4,500</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="gallery" class="gallery">
+  <h2>Inside Our Homes</h2>
+
+  <div class="gallery-buttons">
+    <button onclick="startGallery('kitchen')">Modern Kitchen</button>
+    <button onclick="startGallery('bedroom')">Cozy Bedroom</button>
+    <button onclick="startGallery('deck')">Ocean View Deck</button>
+    <button onclick="startGallery('living')">Open Living Space</button>
+  </div>
+
+  <div class="image-display">
+    <img id="galleryImage" src="images/modernkitchen1.jpg" alt="Interior Image">
+  </div>
+
+  <div class="gallery-controls">
+    <button onclick="prevImage()">⬅ Previous</button>
+    <button onclick="nextImage()">Next ➡</button>
+  </div>
+</section>
+
+<section id="faq" class="faq-contact-section">
+  <div class="container">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-grid">
+      <div class="faq-item">
+        <h4>Are container homes safe in hurricanes?</h4>
+        <p>Yes! Our units are reinforced and meet Florida building standards.</p>
+      </div>
+
+      <div class="faq-item">
+        <h4>Are utilities included?</h4>
+        <p>Yes, water, electric, and Wi-Fi are included.</p>
+      </div>
+
+      <div class="faq-item">
+        <h4>Do you allow pets?</h4>
+        <p>Pet-friendly units are available upon request.</p>
+      </div>
+    </div>
+
+    <div id="contact" class="contact-section">
+      <h2>Contact Us</h2>
+      <p>Email: info@coastalcontainers.com</p>
+      <p>Phone: (727) 301-4245</p>
+
+      <form id="contactForm" class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Tell us what location & dates you're interested in..."></textarea>
+        <button type="submit">Send Inquiry</button>
+        <p id="formMessage"></p>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Coastal Container Homes | Florida Rental Living</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
